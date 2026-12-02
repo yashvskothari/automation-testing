@@ -1,0 +1,7 @@
+product_index,expected_title_contains,expected_price_range
+0,Backpack,29.99
+1,Bike Light,9.99
+2,Bolt T-Shirt,15.99
+3,Fleece Jacket,49.99
+4,Onesie,7.99
+5,Test.allTheThings(),15.99

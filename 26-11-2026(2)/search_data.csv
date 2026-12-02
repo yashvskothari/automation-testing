@@ -1,0 +1,6 @@
+search_term,expected_min_results,test_scenario
+laptop,3,valid_search
+smartphone,2,valid_search
+xyzabc123noproduct,0,no_results_search
+"",0,empty_search
+samsung galaxy,1,brand_search

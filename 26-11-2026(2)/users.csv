@@ -1,0 +1,8 @@
+username,password,expected_result,test_type
+standard_user,secret_sauce,success,valid
+locked_out_user,secret_sauce,failure,locked_user
+problem_user,secret_sauce,success,valid
+performance_glitch_user,secret_sauce,success,valid
+,secret_sauce,failure,empty_username
+standard_user,,failure,empty_password
+wrong_user,wrong_pass,failure,invalid_credentials

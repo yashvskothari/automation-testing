@@ -1,0 +1,5 @@
+# Ignore all Word documents
+*.docx
+
+# Ignore node_modules in any subdirectory
+node_modules/   

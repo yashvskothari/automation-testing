@@ -1,0 +1,38 @@
+{
+  "name": "03-09-2026",
+  "version": "1.0.0",
+  "description": "",
+  "main": "website-test.js",
+  "scripts": {
+    "test": "mocha registration.test.js --reporter mochawesome --reporter-options reportDir=mochawesome-report,reportFilename=registration-report,html=true,json=true"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "mocha": "^12.0.3",
+    "mochawesome": "^8.1.1",
+    "playwright": "^1.63.0",
+    "selenium-webdriver": "^4.50.0"
+  },
+  "dependencies": {
+    "chromedriver": "^151.0.5",
+    "core-util-is": "^1.0.3",
+    "immediate": "^3.0.6",
+    "inherits": "^2.0.4",
+    "isarray": "^1.0.0",
+    "jszip": "^3.10.2",
+    "lie": "^3.3.0",
+    "pako": "^1.0.11",
+    "playwright-core": "^1.63.0",
+    "process-nextick-args": "^2.0.1",
+    "readable-stream": "^2.3.8",
+    "safe-buffer": "^5.1.2",
+    "setimmediate": "^1.0.5",
+    "string_decoder": "^1.1.1",
+    "tmp": "^0.2.7",
+    "util-deprecate": "^1.0.2",
+    "ws": "^8.21.3"
+  }
+}
